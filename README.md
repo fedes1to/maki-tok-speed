@@ -4,7 +4,13 @@ Maki plugin that shows a per-session token-speed (tok/s) indicator in the status
 
 ## Install
 
-Copy `tok_speed.lua` into `~/.config/maki/lua/` and add `require("tok_speed")` to `~/.config/maki/init.lua`.
+Add to `~/.config/maki/init.lua`:
+
+```lua
+maki.pack.add({
+  "https://github.com/fedes1to/maki-tok-speed",
+})
+```
 
 ## License
 
